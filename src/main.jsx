@@ -4,4 +4,5 @@ import App from './Devotional';
 import './style.css';
 import './enhancements.css';
 import './devotional.css';
+import './accessibility.css';
 createRoot(document.getElementById('root')).render(<App/>);
