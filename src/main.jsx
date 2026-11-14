@@ -6,4 +6,5 @@ import './enhancements.css';
 import './devotional.css';
 import './accessibility.css';
 import './controls.css';
+import './editorial.css';
 createRoot(document.getElementById('root')).render(<App/>);
