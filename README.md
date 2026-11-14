@@ -1,29 +1,25 @@
 # Myagdi Jyotish Sewa
 
-React + Vite frontend and Node.js + Express backend. MongoDB is optional.
+React + Vite website with an optional Node/Express server.
 
 ## Run
 
-```sh
 npm install
 npm run build
 npm start
-```
 
-Open http://127.0.0.1:3001. For frontend editing use `npm run dev`. The Vite development server and static hosted preview use the email enquiry fallback.
+Open http://127.0.0.1:3001. Use npm run dev for frontend development.
 
-## Enquiries
+## Current experience
 
-Without MongoDB, the form opens the visitor’s email application with a prepared message; the visitor must send it. It does not claim a booking is confirmed. Phone and email links offer direct contact.
+Nepali is the default language. The top controls switch to English and toggle light/dark themes. Preferences are saved in the browser. Scroll reveals, decorative animations, and hover transitions respect reduced-motion settings.
 
-To store enquiries, copy `.env.example` to `.env`, set `MONGODB_URI`, then restart Express. Requests are validated, limited to 10 per IP per hour, and automatically expire after 90 days. No public endpoint exposes enquiries. Review requests through your secured MongoDB tooling; no automatic staff notification is configured. Use HTTPS and a process manager for a production Node deployment. Configure a shared rate limiter before scaling to multiple processes. Express binds to loopback; configure a reverse proxy for external hosting.
+The enquiry form has been removed. Contact links open WhatsApp at +977 9856000545, call the practice, or open email. WhatsApp messages must be sent by the visitor; appointments are confirmed directly by the business. No database is needed for this experience. The prior optional Express/MongoDB endpoint remains in the source but is not used by the website.
 
-## Business content
+## Business details
 
-The supplied Google share link resolves to a search for Myagdi Jyotish Sewa. Contact details are from https://nepal-streets.openalfa.com/pokhara-lekhnath-metropolitan/services . Confirm address, contact details, and proposed consultation categories with the business before public launch. No prices, credentials, hours, reviews, or guarantees have been invented.
+The provided Google share link resolves to Myagdi Jyotish Sewa. Contact details were sourced from https://nepal-streets.openalfa.com/pokhara-lekhnath-metropolitan/services . Confirm contact details, address, and service categories with the business before public launch.
 
-The Sites preview hosts the static React build. Run Express on Node hosting to enable MongoDB storage. Google Fonts are loaded remotely with local serif and sans-serif fallbacks.
+## Hosting
 
-## Checks
-
-`npm test` validates enquiry input handling. `npm run build` produces `dist/`.
+The private Sites preview hosts the static React build. Express can serve the same build on Node hosting. Fonts load from Google Fonts with local fallbacks.
