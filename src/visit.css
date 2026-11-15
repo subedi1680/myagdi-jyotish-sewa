@@ -1,0 +1,19 @@
+.visit-practice { background: var(--panel); border-block: 1px solid var(--line); scroll-margin-top: 1rem; }
+.visit-inner { max-width: 1200px; padding: clamp(36px,6vw,76px) 5%; margin: auto; display: grid; grid-template-columns: minmax(0,4fr) minmax(0,5fr); gap: clamp(28px,5vw,72px); align-items: center; }
+.visit-details h2 { margin: 0 0 16px; font-size: clamp(32px,4vw,48px); }
+.visit-details address { font-style: normal; font-size: 18px; line-height: 1.65; }
+.visit-directions, .visit-phone, .hero-location { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 5px; text-decoration: underline; }
+.visit-directions, .hero-location { color: var(--accent); }
+.visit-booking { border-top: 1px solid var(--line); margin-top: 18px; padding-top: 6px; }
+.visit-phone { display: flex; width: fit-content; margin-top: 8px; }
+.visit-map { width: 100%; height: clamp(320px,34vw,440px); display: block; background: var(--page); border: 1px solid var(--line); border-radius: 14px; }
+.dev-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; }
+.devotional .dev-actions .dev-call { margin: 0; }
+.hero-location { margin-top: 8px; font-size: 14px; }
+.devotional .verse { padding-block: clamp(24px,3vw,38px); }
+.devotional .verse blockquote { margin-block: 6px; }
+.devotional .footer-peace { color: var(--accent); font-size: 17px; }
+@media(max-width:760px) {
+  .visit-inner { grid-template-columns: 1fr; }
+  .visit-map { height: 300px; }
+}
