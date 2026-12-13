@@ -1,0 +1,13 @@
+.welcome-screen{position:fixed;inset:0;z-index:2000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:36px;padding:28px;box-sizing:border-box;background:var(--page);color:var(--ink);text-align:center;opacity:1;transition:opacity 450ms ease}
+.welcome-screen.welcome-leaving{opacity:0}
+.welcome-content{max-width:100%;animation:welcome-arrive 900ms ease both}
+.welcome-om{display:block;font-family:'Noto Serif Devanagari',serif;font-size:clamp(64px,12vw,100px);line-height:1.5;color:var(--accent,#a83c25)}
+.welcome-content blockquote{font-family:'Noto Serif Devanagari',serif;font-size:clamp(24px,5vw,42px);line-height:1.9;margin:18px 0;color:var(--accent,#a83c25)}
+.welcome-content p{font-size:clamp(15px,3vw,18px);line-height:1.9;color:var(--muted);margin:0}
+.welcome-line{display:block;width:90px;height:2px;background:var(--accent,#a83c25);margin:30px auto 0;transform-origin:center;animation:welcome-line 3050ms ease both}
+.welcome-skip{padding:12px 20px;min-height:44px;border:1px solid var(--line);border-radius:30px;background:transparent;color:var(--ink);font:inherit;cursor:pointer}
+.welcome-skip:focus-visible{outline:3px solid var(--accent,#a83c25);outline-offset:5px}
+@keyframes welcome-arrive{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes welcome-line{from{transform:scaleX(0);opacity:.3}to{transform:scaleX(1);opacity:1}}
+.welcome-screen[data-paused=true],.welcome-screen[data-paused=true] *{animation:none;transition:none}
+@media(prefers-reduced-motion:reduce){.welcome-screen,.welcome-screen *{animation:none!important;transition:none!important}}

@@ -1,1 +1,198 @@
 .devotional .simple-services h2{margin-bottom:18px}.guidance-intro{max-width:760px;margin:0 auto 36px;text-align:center}.devotional .simple-services>div{align-items:stretch}.devotional .simple-services a{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:28px 24px;border:1px solid var(--line);border-radius:12px;background:var(--page)}.devotional .simple-services a:hover{background:var(--panel)}.devotional .simple-services a h3{flex:none;margin:0;line-height:1.5}.devotional .simple-services a>p{margin:0;font-size:16px;line-height:1.85}.guidance-cta{display:flex;justify-content:space-between;align-items:center;gap:14px;align-self:stretch;margin-top:auto;padding-top:18px;font-size:14px;font-weight:600;color:var(--accent)}.devotional .dev-contact h2{max-width:840px;margin-left:auto;margin-right:auto}.devotional .contact-intro{max-width:680px;margin:0 auto 24px}.devotional .dev-copy>p:not(.dev-kicker){max-width:490px}@media(max-width:700px){.devotional .simple-services a{padding:24px}.guidance-intro{text-align:left}.devotional .dev-contact h2{font-size:28px!important}}
+.devotional .simple-services > div > a {
+  min-width: 0;
+}
+
+.service-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+.consultation-artwork {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 8 / 5;
+  overflow: hidden;
+  border-radius: 8px;
+  background: radial-gradient(ellipse at 50% 40%, #f8ebd5, #e2c5a3);
+  container-type: inline-size;
+}
+
+.consultation-chart {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 49%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  background: #fff2de;
+  box-shadow: 0 0 0 4px #fff2de, 0 5px 15px #65432440;
+}
+
+.consultation-chart > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;
+}
+
+.consultation-artwork[data-chart-count='2'] .consultation-chart {
+  width: 29%;
+  left: 19.5%;
+}
+
+.consultation-artwork[data-chart-count='2'] .consultation-chart:last-child {
+  left: 80.5%;
+}
+
+.chart-number {
+  position: absolute;
+  color: #182342;
+  font-family: 'Noto Sans Devanagari', 'Nirmala UI', sans-serif;
+  font-size: 0.75rem;
+  font-size: 3.45cqw;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.consultation-artwork[data-chart-count='1'] .chart-number {
+  font-size: 0.875rem;
+  font-size: 4.7cqw;
+}
+
+.devotional footer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 2px clamp(12px, 2.5vw, 30px);
+  padding-block: 8px max(8px, env(safe-area-inset-bottom, 0px));
+  /* Leave room beside the content for the fixed accessibility launcher. */
+  padding-inline: max(16px, 5%, env(safe-area-inset-left, 0px))
+    max(88px, 5%, calc(env(safe-area-inset-right, 0px) + 66px));
+  color: var(--muted);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.footer-credit {
+  text-align: right;
+}
+
+@media (max-width: 850px) {
+  .devotional footer {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 45%);
+  }
+
+  .devotional footer .footer-peace {
+    font-size: 0.875rem;
+    text-align: right;
+  }
+
+  .footer-credit {
+    grid-column: 1 / -1;
+    text-align: left;
+  }
+}
+
+.consultation-process{max-width:1200px;margin:auto;padding:15px 5% 65px}
+.devotional .consultation-process h2{text-align:center;font-size:clamp(27px,3vw,36px);margin:0 0 32px}
+.consultation-process ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;list-style:none;margin:0;padding:0}
+.consultation-process li{border-top:1px solid var(--line);padding-top:22px}
+.process-number{color:var(--accent);font-size:22px}
+.devotional .consultation-process h3{font-size:20px;line-height:1.6;margin:14px 0 8px}
+.consultation-process p{margin:0}
+@media(max-width:700px){.consultation-process{padding:10px 6% 45px}.consultation-process ol{grid-template-columns:1fr;gap:24px}}
+.devotional .practitioner-name{color:var(--accent);font-size:clamp(23px,3vw,32px);font-weight:600;line-height:1.7;margin:0 0 18px}
+.traditional-services,.practice-faq{max-width:1200px;margin:auto;padding:10px 5% 65px}
+.devotional .traditional-services h2,.devotional .practice-faq h2{font-size:clamp(27px,3vw,36px);text-align:center;margin:0 0 30px}
+.traditional-services>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.devotional .traditional-services article{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:28px}
+.traditional-services .service-image{margin-bottom:14px}
+.devotional .traditional-services h3{font-size:24px;margin:0 0 12px}
+.devotional .traditional-services p{min-height:0;margin:0 0 18px}
+.devotional .traditional-services a{font-size:15px;min-height:44px;display:inline-flex;align-items:center;margin:0;color:var(--accent)}
+.practice-faq details{max-width:850px;margin:auto;border-bottom:1px solid var(--line);padding:18px 0}
+.practice-faq summary{cursor:pointer;font-size:18px;font-weight:600;line-height:1.8;padding:6px 0}
+.practice-faq summary::marker{color:var(--accent)}
+.practice-faq summary:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+.practice-faq details p{margin:12px 0 4px}
+@media(max-width:700px){.traditional-services,.practice-faq{padding:10px 6% 45px}.traditional-services>div{grid-template-columns:1fr}}
+
+.devotional .dev-copy > h1 + p {
+  margin-bottom: 10px;
+}
+
+.devotional .dev-copy > .hero-availability {
+  margin: 0 0 22px;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.devotional .dev-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+
+.devotional .dev-actions .dev-call {
+  flex-wrap: wrap;
+  gap: 0 6px;
+  min-height: 48px;
+  margin: 0;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.devotional .dev-actions .dev-call span {
+  white-space: nowrap;
+}
+
+.devotional .dev-actions .dev-call:hover {
+  background: var(--panel);
+  border-color: var(--accent);
+}
+
+.devotional .hero-links {
+  position: static;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 0 clamp(14px, 2.5vw, 24px);
+  width: fit-content;
+  margin-top: 16px;
+  padding: 4px 0 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 0;
+  background: transparent;
+}
+
+.devotional .hero-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  max-width: 100%;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.devotional .hero-links a:hover {
+  color: var(--accent);
+}
+
+html[data-large-text=true] .devotional .hero-links a {
+  font-size: 1.25rem;
+}

@@ -1,0 +1,40 @@
+.practitioner-intro{max-width:1200px;margin:0 auto;padding:10px 5% 70px}
+.practitioner-profile{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr);gap:clamp(28px,5vw,64px);align-items:center}
+.practitioner-portrait{margin:0;padding:9px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+.practitioner-portrait img{display:block;width:100%;height:auto;border-radius:9px}
+.practitioner-label{color:var(--accent);font-size:12px;letter-spacing:1.3px;margin:0 0 14px}
+.devotional .practitioner-copy h2{font-size:clamp(27px,3vw,38px);line-height:1.6;margin:0 0 20px}
+.practitioner-summary{font-size:18px;line-height:1.95;margin:0 0 24px}
+.practitioner-education{border-top:1px solid var(--line);padding-top:20px}
+.devotional .practitioner-education h3{font-size:18px;margin:0 0 10px;color:var(--accent)}
+.practitioner-education p{font-size:16px;line-height:2;margin:0}
+.practitioner-prayer{margin:40px 0 0;border:1px solid var(--line);padding:9px;border-radius:16px;background:var(--panel)}
+.practitioner-prayer img{display:block;width:100%;height:auto;border-radius:9px}
+.practitioner-prayer figcaption{text-align:center;color:var(--muted);font-size:14px;line-height:1.8;padding:15px 12px 7px}
+@media(max-width:700px){.practitioner-intro{padding:10px 6% 45px}.practitioner-profile{grid-template-columns:1fr;gap:26px}.practitioner-portrait{width:100%;max-width:340px;box-sizing:border-box;justify-self:center}.practitioner-summary{font-size:17px}.practitioner-prayer{margin-top:28px}}
+.practitioner-points{margin:0;padding-left:23px;list-style:disc}
+.practitioner-points li{padding:0 0 18px 8px;color:var(--accent)}
+.practitioner-points li:last-child{padding-bottom:0}
+.devotional .practitioner-points h3{font-size:18px;line-height:1.7;margin:0 0 5px;color:var(--ink)}
+.devotional .practitioner-points p{margin:0;font-size:16px;line-height:1.95}
+[data-intro-reveal].intro-pending{opacity:0;transform:translateY(22px);transition:opacity 650ms ease var(--intro-delay,0ms),transform 650ms ease var(--intro-delay,0ms)}
+[data-intro-reveal].intro-visible{opacity:1;transform:none}
+.devotional[data-paused=true] [data-intro-reveal]{opacity:1;transform:none;transition:none}
+@media(prefers-reduced-motion:reduce){[data-intro-reveal].intro-pending{opacity:1;transform:none;transition:none}}
+#introduction,#consultations{scroll-margin-top:30px}
+.intro-photo-scene,.intro-prayer-scene{perspective:1100px;min-width:0}
+.intro-photo-scene{position:relative;isolation:isolate;padding:28px 20px;box-sizing:border-box}
+.intro-photo-decor{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+.intro-photo-decor .halo{width:110%;height:auto;aspect-ratio:1;max-width:none}
+.intro-photo-decor .h-two{width:120%}
+.intro-photo-decor .p1{top:0;left:9%}
+.intro-photo-decor .p2{right:0;top:34%}
+.intro-photo-decor .p3{bottom:0;left:3%}
+.intro-photo-scene .practitioner-portrait{position:relative;z-index:2}
+.intro-photo-float{transform-style:preserve-3d;animation:shrine-float 8s ease-in-out infinite;box-shadow:0 24px 45px #442d271c,5px 5px 0 var(--line)}
+.intro-prayer-scene{margin-top:44px}
+.intro-prayer-scene .practitioner-prayer{margin-top:0;animation-delay:-4s;animation-name:intro-wide-float}
+@keyframes intro-wide-float{0%,100%{transform:translateY(0) rotateY(-2deg) rotateX(1deg)}50%{transform:translateY(-10px) rotateY(2deg) rotateX(-1deg)}}
+.devotional[data-paused=true] .intro-photo-float{transform:none}
+@media(max-width:700px){.intro-photo-scene{width:100%;max-width:340px;justify-self:center}.intro-prayer-scene{margin-top:30px}.intro-photo-float{animation-name:intro-wide-float}}
+@media(prefers-reduced-motion:reduce){.intro-photo-float{animation:none!important;transform:none}}

@@ -1,9 +1,16 @@
 export const editorial = {
   ne: {
-    headline: ['परम्परागत ज्ञान।', 'व्यक्तिगत मार्गदर्शन।'],
-    introduction: 'जीवनका महत्वपूर्ण निर्णयलाई समय र विचार चाहिन्छ। म्याग्दी ज्योतिष सेवामा जन्मकुण्डली, सम्बन्ध र पेशासम्बन्धी जिज्ञासामा केन्द्रित व्यक्तिगत परामर्श प्राप्त गर्नुहोस् — ज्योतिष परम्पराको दृष्टिकोणबाट आफ्नो परिस्थितिलाई गहिरोसँग बुझ्न।',
+    headline: ['पोखरामा परम्परागत', 'ज्योतिष परामर्श'],
+    introduction: 'पोखराको म्याग्दी ज्योतिष सेवामा जन्मकुण्डली अध्ययन, विवाहका लागि कुण्डली मिलान र पेशासम्बन्धी व्यक्तिगत परामर्श लिनुहोस्। ज्योतिष परम्पराको दृष्टिकोणबाट आफ्ना प्रश्नबारे छलफल गर्नुहोस्।',
+    availability: 'पोखरामा प्रत्यक्ष भेटेर वा WhatsApp र Viber मार्फत अनलाइन परामर्श लिन सक्नुहुन्छ।',
+    whatsappAction: 'WhatsApp मा सन्देश पठाउनुहोस्',
+    callAction: 'फोन गर्नुहोस्',
+    sectionNavLabel: 'पृष्ठका मुख्य खण्डहरू',
+    consultationsLink: 'परामर्श सेवाहरू',
+    practitionerLink: 'ज्योतिषीको परिचय',
+    visitLink: 'भेट्ने स्थान',
     action: 'परामर्शको समय लिनुहोस्',
-    servicesTitle: 'जीवनका महत्वपूर्ण निर्णयका लागि परामर्श',
+    servicesTitle: 'ज्योतिष परामर्शका सेवाहरू',
     servicesIntro: 'तपाईंको परिस्थिति र प्राथमिकतामा केन्द्रित मार्गदर्शन। प्रत्येक परामर्शले सम्बन्धित विषयलाई बुझ्न, आफ्ना प्रश्न स्पष्ट गर्न र आगामी कदमबारे विचार गर्न स्थान दिन्छ।',
     descriptions: [
       'जन्म मिति, समय र स्थानका आधारमा कुण्डलीको अध्ययन। आफ्नो स्वभाव, व्यक्तिगत प्रवृत्ति र जीवनका विभिन्न चरणलाई ज्योतिषीय दृष्टिकोणबाट बुझ्न केन्द्रित परामर्श।',
@@ -12,14 +19,21 @@ export const editorial = {
     ],
     categoryAction: 'यस विषयमा परामर्श लिनुहोस्',
     contactTitle: 'आफ्नो आगामी कदमलाई विचारपूर्वक अघि बढाउनुहोस्।',
-    contactIntro: 'तपाईंका महत्वपूर्ण प्रश्नलाई समर्पित समय दिनुहोस्। व्यक्तिगत परामर्शको उपलब्ध समय र शुल्क बुझ्न WhatsApp वा फोनमार्फत सम्पर्क गर्नुहोस्।',
+    contactIntro: 'तपाईंका महत्वपूर्ण प्रश्नलाई समर्पित समय दिनुहोस्। व्यक्तिगत परामर्शको उपलब्ध समय बुझ्न WhatsApp वा फोनमार्फत सम्पर्क गर्नुहोस्।',
     footer: 'परम्परामा आधारित। तपाईंमा केन्द्रित।'
   },
   en: {
-    headline: ['Traditional wisdom.', 'Personal guidance.'],
-    introduction: 'Important decisions deserve time and perspective. Myagdi Jyotish Sewa offers personal consultations focused on your birth chart, relationships, and career — bringing the Jyotish tradition to the questions that matter in your life.',
+    headline: ['Traditional astrology', 'in Pokhara'],
+    introduction: 'Myagdi Jyotish Sewa offers birth chart readings, marriage compatibility consultations and career guidance in Pokhara. Discuss your questions with a practitioner grounded in the Jyotish tradition.',
+    availability: 'Consultations are available in person in Pokhara or online via WhatsApp and Viber.',
+    whatsappAction: 'Message on WhatsApp',
+    callAction: 'Call',
+    sectionNavLabel: 'On this page',
+    consultationsLink: 'Consultations',
+    practitionerLink: 'Meet the practitioner',
+    visitLink: 'Visit',
     action: 'Request a consultation',
-    servicesTitle: 'Guidance for life’s important decisions',
+    servicesTitle: 'Astrology consultations',
     servicesIntro: 'A focused consultation starts with your circumstances and priorities. Each service gives you space to understand the subject, clarify your questions, and consider your next steps.',
     descriptions: [
       'A personal study of your birth chart using your date, time, and place of birth. Explore temperament, individual tendencies, and life’s different phases through the perspective of Jyotish.',
@@ -28,7 +42,7 @@ export const editorial = {
     ],
     categoryAction: 'Request this consultation',
     contactTitle: 'Give your next step the consideration it deserves.',
-    contactIntro: 'Set aside time for the questions that matter. Contact the practice by WhatsApp or phone to arrange a personal consultation and discuss availability and fees.',
+    contactIntro: 'Set aside time for the questions that matter. Contact the practice by WhatsApp or phone to arrange a personal consultation and discuss availability.',
     footer: 'Rooted in tradition. Focused on you.'
   }
 };

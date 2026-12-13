@@ -1,4 +1,5 @@
 import React from 'react';
+import {practicePhone, practicePhoneLabel} from './site';
 
 const destination = encodeURIComponent('Myagdi Jyotish Sewa, Pokhara, Nepal');
 const directions = 'https://www.google.com/maps/dir/?api=1&destination=' + destination;
@@ -15,9 +16,9 @@ export default function Visit({ ne, address, whatsapp, action }) {
             {ne ? 'आउने बाटो हेर्नुहोस्' : 'Get directions'} ↗
           </a>
           <div className="visit-booking">
-            <p>{ne ? 'आउनुअघि परामर्शको समय र शुल्क पक्का गर्न फोन वा WhatsApp मार्फत सम्पर्क गर्नुहोस्।' : 'Before your visit, call or message the practice to confirm your consultation time and fee.'}</p>
+            <p>{ne ? 'आउनुअघि परामर्शको समय पक्का गर्न फोन वा WhatsApp मार्फत सम्पर्क गर्नुहोस्।' : 'Before your visit, call or message the practice to confirm your consultation time.'}</p>
             <a className="button" href={whatsapp} target="_blank" rel="noreferrer">{action} ↗</a>
-            <a className="visit-phone" href="tel:+9779856000545">+977 9856000545</a>
+            <a className="visit-phone" href={'tel:' + practicePhone}>{practicePhoneLabel}</a>
           </div>
         </div>
         <iframe className="visit-map" loading="lazy" title={ne ? 'पोखरामा म्याग्दी ज्योतिष सेवाको नक्सा' : 'Map of Myagdi Jyotish Sewa in Pokhara'}
