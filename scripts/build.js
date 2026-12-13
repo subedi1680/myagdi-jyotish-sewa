@@ -2,12 +2,13 @@ import {mkdir, readFile, writeFile} from 'node:fs/promises';
 import {dirname, join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {build, createServer, loadEnv} from 'vite';
+import {editorial, traditionalServices} from '../src/editorial.js';
 import {content} from '../src/content.js';
 import {practicePhone, sitePages} from '../src/site.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const dist = join(root, 'dist');
-const defaultSiteUrl = 'https://myagdi-jyotish-sewa-rajan.jammymanta4.chatgpt.site';
+const defaultSiteUrl = 'https://myagdi-jyotish-sewa.vercel.app';
 const productionDomain = process.env.VERCEL_PROJECT_PRODUCTION_URL;
 const configuredSiteUrl = loadEnv('production', root, 'SITE_URL').SITE_URL ||
   (productionDomain ? `https://${productionDomain}` : defaultSiteUrl);
@@ -24,6 +25,10 @@ const escapeHtml = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;
 
 function pageHead(page, lang) {
   const canonical = absoluteUrl(page.path);
+  const services = [
+    ...editorial[lang].descriptions.map((description, i) => [content[lang].services[i][0], description]),
+    ...traditionalServices[lang]
+  ];
   const schema = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -37,7 +42,25 @@ function pageHead(page, lang) {
         publisher: {'@id': practiceId}
       },
       {
+        '@type': 'WebPage',
+        '@id': canonical + '#webpage',
+        url: canonical,
+        name: page.title,
+        description: page.description,
+        inLanguage: lang,
+        isPartOf: {'@id': homepage + '#website'},
+        mainEntity: {'@id': practiceId}
+      },
+      {
         '@type': 'LocalBusiness',
+        hasOfferCatalog: {
+          '@type': 'OfferCatalog',
+          name: lang === 'ne' ? 'ज्योतिष परामर्श तथा धार्मिक सेवा' : 'Astrology consultations and religious services',
+          itemListElement: services.map(([name, description]) => ({
+            '@type': 'Offer',
+            itemOffered: {'@type': 'Service', name, description, provider: {'@id': practiceId}}
+          }))
+        },
         '@id': practiceId,
         url: homepage,
         name: content.en.brand,
@@ -78,6 +101,7 @@ function pageHead(page, lang) {
       `<link rel="alternate" hreflang="${code}" href="${escapeHtml(absoluteUrl(alternate.path))}">`),
     `<link rel="alternate" hreflang="x-default" href="${escapeHtml(homepage)}">`,
     ...Object.entries(ogTags).map(([property, value]) => `<meta property="og:${property}" content="${escapeHtml(value)}">`),
+    '<meta name="robots" content="max-image-preview:large">',
     '<meta name="twitter:card" content="summary">',
     `<script type="application/ld+json">${JSON.stringify(schema).replaceAll('<', '\\u003c')}</script>`
   ].join('\n    ');

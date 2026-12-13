@@ -1,4 +1,5 @@
 import React from 'react';
+import {traditionalServices} from './editorial';
 import {guidanceLink} from './whatsapp';
 
 const traditionalServiceImages = [
@@ -7,13 +8,7 @@ const traditionalServiceImages = [
 ];
 
 export function TraditionalServices({ne}) {
-  const services = ne ? [
-    ['कर्मकाण्ड', 'विभिन्न धार्मिक संस्कार तथा कर्मकाण्डका लागि सेवा उपलब्ध छ। कार्यक्रमको विवरण, स्थान र समयबारे अग्रिम सम्पर्क गरी समन्वय गर्नुहोस्।'],
-    ['पुराण वाचन', 'पुराण वाचन तथा धार्मिक अनुष्ठानका लागि अग्रिम सम्पर्क गर्नुहोस्। आफ्नो कार्यक्रमअनुसार आवश्यक तयारी र उपलब्ध समय पक्का गर्नुहोस्।']
-  ] : [
-    ['Religious rituals', 'Services are available for religious ceremonies and traditional rites. Contact the practice beforehand to coordinate the ceremony, location, and date.'],
-    ['Purana recitation', 'Arrange Purana recitation and religious observances by contacting the practice in advance to discuss preparation and availability.']
-  ];
+  const services = traditionalServices[ne ? 'ne' : 'en'];
   return <section className="traditional-services" id="traditional-services" aria-labelledby="traditional-heading">
     <h2 id="traditional-heading">{ne ? 'धार्मिक संस्कार तथा पुराण वाचन' : 'Rituals and Purana recitation'}</h2>
     <div>

@@ -37,7 +37,7 @@ export const editorial = {
     servicesIntro: 'A focused consultation starts with your circumstances and priorities. Each service gives you space to understand the subject, clarify your questions, and consider your next steps.',
     descriptions: [
       'A personal study of your birth chart using your date, time, and place of birth. Explore temperament, individual tendencies, and life’s different phases through the perspective of Jyotish.',
-      'Chart matching and compatibility insights for marriage and partnership. Consider the questions surrounding shared expectations, mutual understanding, and the commitment ahead.',
+      'Kundali matching compares two birth charts. Discuss what each partner expects from marriage and bring questions about compatibility and life together.',
       'A focused consultation for career choices, changing responsibilities, or a new chapter in life. Reflect on your circumstances and priorities alongside a traditional astrological perspective.'
     ],
     categoryAction: 'Request this consultation',
@@ -45,4 +45,15 @@ export const editorial = {
     contactIntro: 'Set aside time for the questions that matter. Contact the practice by WhatsApp or phone to arrange a personal consultation and discuss availability.',
     footer: 'Rooted in tradition. Focused on you.'
   }
+};
+
+export const traditionalServices = {
+  ne: [
+    ['कर्मकाण्ड', 'विभिन्न धार्मिक संस्कार तथा कर्मकाण्डका लागि सेवा उपलब्ध छ। कार्यक्रमको विवरण, स्थान र समयबारे अग्रिम सम्पर्क गरी समन्वय गर्नुहोस्।'],
+    ['पुराण वाचन', 'पुराण वाचन तथा धार्मिक अनुष्ठानका लागि अग्रिम सम्पर्क गर्नुहोस्। आफ्नो कार्यक्रमअनुसार आवश्यक तयारी र उपलब्ध समय पक्का गर्नुहोस्।']
+  ],
+  en: [
+    ['Religious rituals', 'Services are available for religious ceremonies and traditional rites. Contact the practice beforehand to coordinate the ceremony, location, and date.'],
+    ['Purana recitation', 'Arrange Purana recitation and religious observances by contacting the practice in advance to discuss preparation and availability.']
+  ]
 };
