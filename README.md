@@ -1,31 +1,35 @@
 # Myagdi Jyotish Sewa
 
-React + Vite website with an optional Node/Express server.
+A bilingual website for an astrology practice in Pokhara. Visitors can compare consultation options in Nepali and English before contacting the practice.
 
-## Run
+**[Live demo](https://myagdi-jyotish-sewa.vercel.app/)** · [Case study](https://www.subedirajan.com.np/projects/myagdi-jyotish-sewa/)
 
-npm install
-npm run build
-npm start
+![React](https://img.shields.io/badge/React-252943?style=flat&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-252943?style=flat&logo=vite&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-252943?style=flat&logo=javascript&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-252943?style=flat&logo=css&logoColor=white)
 
-Open http://127.0.0.1:3001. Use npm run dev for frontend development.
+![Nepali homepage with a framed illustration of Ganesha](docs/screenshots/myagdi-home.webp)
 
-## Current experience
+## Try it
 
-Nepali is available at `/` and English at `/en/`. The language links navigate between the two versions. Theme and accessibility preferences are saved in the browser. Scroll reveals, decorative animations, and hover transitions respect reduced-motion settings.
+1. Start on the [Nepali homepage](https://myagdi-jyotish-sewa.vercel.app/) or open [the English version](https://myagdi-jyotish-sewa.vercel.app/en/).
+2. Browse the consultation cards. Switch to dark mode, enlarge the text or pause animations. Preferences persist in your browser.
 
-The enquiry form has been removed. Contact links open WhatsApp at +977 9856000545, call the practice, or open email. WhatsApp messages must be sent by the visitor; appointments are confirmed directly by the business. No database is needed for this experience. The prior optional Express/MongoDB endpoint remains in the source but is not used by the website.
+Contact links open WhatsApp, phone or email. The visitor sends the message and the practice confirms the appointment directly.
 
-## Business details
+| Consultation cards | Accessibility controls |
+| --- | --- |
+| ![Consultation cards](docs/screenshots/myagdi-services.webp) | ![Accessibility controls](docs/screenshots/myagdi-access.webp) |
 
-The provided Google share link resolves to Myagdi Jyotish Sewa. Contact details were sourced from https://nepal-streets.openalfa.com/pokhara-lekhnath-metropolitan/services . Confirm contact details, address, and service categories with the business before public launch.
+## Run locally
 
-## Hosting
+```sh
+npm ci
+npm run dev
+```
 
-The private Sites preview hosts the static React build. Express can serve the same build on Node hosting. Fonts load from Google Fonts with local fallbacks.
+Use `npm run build` followed by `npm start` to serve the production build at [127.0.0.1:3001](http://127.0.0.1:3001/). The public site is static and needs no database. The optional Express and MongoDB enquiry endpoint is unused by the website.
 
-## Search and sharing
+## Hosting and search
 
-`npm run build` writes fully rendered HTML for both languages, including canonical and alternate language links, local business structured data, and social preview metadata. It also writes `dist/robots.txt` and `dist/sitemap.xml`.
+Vercel serves the generated `dist/` folder. Both languages have prerendered HTML, canonical and alternate links, structured business data and social previews. The build generates [robots.txt](https://myagdi-jyotish-sewa.vercel.app/robots.txt) and a [sitemap](https://myagdi-jyotish-sewa.vercel.app/sitemap.xml). Set `SITE_URL` to the public HTTPS origin before rebuilding for a different domain.
 
-The build uses the Sites URL by default. If the site moves to another public origin, set `SITE_URL` in `.env` or the build environment and rebuild before publishing. Search engines need anonymous access to both page URLs and the sitemap. The current owner-only Sites access requires sign-in.
+Confirm any changes to addresses, services and [directory details](https://nepal-streets.openalfa.com/pokhara-lekhnath-metropolitan/services) with the practice before publishing.
