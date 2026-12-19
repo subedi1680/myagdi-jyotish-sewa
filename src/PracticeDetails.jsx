@@ -4,7 +4,7 @@ import {guidanceLink} from './whatsapp';
 
 const traditionalServiceImages = [
   '/service-puja-thali.webp',
-  '/service-purana-manuscript.webp'
+  '/rigveda-devanagari.jpg'
 ];
 
 export function TraditionalServices({ne}) {
@@ -15,7 +15,8 @@ export function TraditionalServices({ne}) {
       {services.map(([title, description], index) => (
         <article key={title}>
           <img className="service-image" src={traditionalServiceImages[index]} width="800" height="500"
-            alt="" loading="lazy" decoding="async" />
+            alt={index === 1 ? (ne ? 'देवनागरी लिपिमा लेखिएको ऋग्वेदको हस्तलिखित पाण्डुलिपि' : 'Handwritten Rigveda manuscript in Devanagari script') : ''}
+            loading="lazy" decoding="async" />
           <h3>{title}</h3>
           <p>{description}</p>
           <a href={guidanceLink(title, ne ? 'ne' : 'en')} target="_blank" rel="noreferrer">{ne ? 'कार्यक्रमबारे सम्पर्क गर्नुहोस्' : 'Discuss your ceremony'} ↗</a>
