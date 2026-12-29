@@ -9,7 +9,7 @@ export default function Welcome({ne, paused, onComplete}) {
   useEffect(() => {
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
-    const timer = window.setTimeout(() => setLeaving(true), 3050);
+    const timer = window.setTimeout(() => setLeaving(true), 1800);
     const escape = event => {
       if (event.key === 'Escape') setLeaving(true);
     };
@@ -29,7 +29,7 @@ export default function Welcome({ne, paused, onComplete}) {
       if (restoreFocus.current) {
         requestAnimationFrame(() => document.getElementById('main-content')?.focus({preventScroll:true}));
       }
-    }, paused ? 0 : 450);
+    }, paused ? 0 : 250);
     return () => window.clearTimeout(timer);
   }, [leaving, paused, onComplete]);
 
