@@ -1,31 +1,31 @@
 export const editorial = {
   ne: {
-    headline: ['पोखरामा परम्परागत', 'ज्योतिष परामर्श'],
-    introduction: 'पोखराको म्याग्दी ज्योतिष सेवामा जन्मकुण्डली अध्ययन, विवाहका लागि कुण्डली मिलान र पेशासम्बन्धी व्यक्तिगत परामर्श लिनुहोस्। ज्योतिष परम्पराको दृष्टिकोणबाट आफ्ना प्रश्नबारे छलफल गर्नुहोस्।',
-    availability: 'पोखरामा प्रत्यक्ष भेटेर वा WhatsApp र Viber मार्फत अनलाइन परामर्श लिन सक्नुहुन्छ।',
-    whatsappAction: 'WhatsApp मा सन्देश पठाउनुहोस्',
+    headline: ['पोखरामा ज्योतिष', 'परामर्श'],
+    introduction: 'ज्यो. पं. खगेश्वोर सुवेदीसँग जन्मकुण्डली, विवाहका लागि कुण्डली मिलान वा पेशासम्बन्धी प्रश्नबारे छलफल गर्नुहोस्।',
+    availability: 'रक्षा मार्ग, पोखरामा प्रत्यक्ष वा WhatsApp र Viber मार्फत अनलाइन।',
+    whatsappAction: 'WhatsApp मा सम्पर्क',
     callAction: 'फोन गर्नुहोस्',
     sectionNavLabel: 'पृष्ठका मुख्य खण्डहरू',
     consultationsLink: 'परामर्श सेवाहरू',
     practitionerLink: 'ज्योतिषीको परिचय',
     visitLink: 'भेट्ने स्थान',
     action: 'परामर्शको समय लिनुहोस्',
-    servicesTitle: 'ज्योतिष परामर्शका सेवाहरू',
+    servicesTitle: 'परामर्शका विषयहरू',
     servicesIntro: 'तपाईंको परिस्थिति र प्राथमिकतामा केन्द्रित मार्गदर्शन। प्रत्येक परामर्शले सम्बन्धित विषयलाई बुझ्न, आफ्ना प्रश्न स्पष्ट गर्न र आगामी कदमबारे विचार गर्न स्थान दिन्छ।',
     descriptions: [
-      'जन्म मिति, समय र स्थानका आधारमा कुण्डलीको अध्ययन। आफ्नो स्वभाव, व्यक्तिगत प्रवृत्ति र जीवनका विभिन्न चरणलाई ज्योतिषीय दृष्टिकोणबाट बुझ्न केन्द्रित परामर्श।',
-      'विवाह र साझेदारीका विषयमा कुण्डली मिलान तथा अनुकूलताको अध्ययन। सम्बन्धका अपेक्षा र आपसी समझदारीसँग जोडिएका प्रश्नमा विचारपूर्ण मार्गदर्शन।',
-      'पेशागत छनोट, जिम्मेवारीमा परिवर्तन वा जीवनको नयाँ चरणबारे परामर्श। आफ्नो परिस्थिति र प्राथमिकतालाई ज्योतिषीय दृष्टिकोणसँग जोडेर आगामी कदमबारे मनन गर्नुहोस्।'
+      'जन्म मिति, समय र स्थानका आधारमा कुण्डली हेरी आफ्नो स्वभाव र जीवनका विभिन्न चरणबारे बुझ्नुहोस्।',
+      'विवाहअघि दुवै जनाको कुण्डली मिलाएर आपसी अनुकूलता र अपेक्षाबारे छलफल गर्नुहोस्।',
+      'पेशा छनोट, काम परिवर्तन वा नयाँ जिम्मेवारीबारे आफ्ना प्रश्न लिएर आउनुहोस्।'
     ],
-    categoryAction: 'यस विषयमा परामर्श लिनुहोस्',
+    categoryAction: 'समय लिनुहोस्',
     contactTitle: 'आफ्नो आगामी कदमलाई विचारपूर्वक अघि बढाउनुहोस्।',
     contactIntro: 'तपाईंका महत्वपूर्ण प्रश्नलाई समर्पित समय दिनुहोस्। व्यक्तिगत परामर्शको उपलब्ध समय बुझ्न WhatsApp वा फोनमार्फत सम्पर्क गर्नुहोस्।',
     footer: 'परम्परामा आधारित। तपाईंमा केन्द्रित।'
   },
   en: {
-    headline: ['Traditional astrology', 'in Pokhara'],
-    introduction: 'Myagdi Jyotish Sewa offers birth chart readings, marriage compatibility consultations and career guidance in Pokhara. Discuss your questions with a practitioner grounded in the Jyotish tradition.',
-    availability: 'Consultations are available in person in Pokhara or online via WhatsApp and Viber.',
+    headline: ['Jyotish consultations', 'in Pokhara'],
+    introduction: 'Meet with Pandit Khageshwor Subedi for a birth chart reading, Kundali matching or advice about your career.',
+    availability: 'Visit Rakshya Marga or meet online via WhatsApp or Viber.',
     whatsappAction: 'Message on WhatsApp',
     callAction: 'Call',
     sectionNavLabel: 'On this page',
@@ -36,11 +36,11 @@ export const editorial = {
     servicesTitle: 'Astrology consultations',
     servicesIntro: 'A focused consultation starts with your circumstances and priorities. Each service gives you space to understand the subject, clarify your questions, and consider your next steps.',
     descriptions: [
-      'A personal study of your birth chart using your date, time, and place of birth. Explore temperament, individual tendencies, and life’s different phases through the perspective of Jyotish.',
-      'Kundali matching compares two birth charts. Discuss what each partner expects from marriage and bring questions about compatibility and life together.',
-      'A focused consultation for career choices, changing responsibilities, or a new chapter in life. Reflect on your circumstances and priorities alongside a traditional astrological perspective.'
+      'Explore your birth chart using your date, time and place of birth. Bring questions about the stage of life you’re in.',
+      'Compare two birth charts through Kundali matching and discuss your expectations for married life.',
+      'Talk through a career decision, a change of role or the timing of a new venture.'
     ],
-    categoryAction: 'Request this consultation',
+    categoryAction: 'Ask about a consultation',
     contactTitle: 'Give your next step the consideration it deserves.',
     contactIntro: 'Set aside time for the questions that matter. Contact the practice by WhatsApp or phone to arrange a personal consultation and discuss availability.',
     footer: 'Rooted in tradition. Focused on you.'
@@ -49,11 +49,11 @@ export const editorial = {
 
 export const traditionalServices = {
   ne: [
-    ['कर्मकाण्ड', 'विभिन्न धार्मिक संस्कार तथा कर्मकाण्डका लागि सेवा उपलब्ध छ। कार्यक्रमको विवरण, स्थान र समयबारे अग्रिम सम्पर्क गरी समन्वय गर्नुहोस्।'],
-    ['पुराण वाचन', 'पुराण वाचन तथा धार्मिक अनुष्ठानका लागि अग्रिम सम्पर्क गर्नुहोस्। आफ्नो कार्यक्रमअनुसार आवश्यक तयारी र उपलब्ध समय पक्का गर्नुहोस्।']
+    ['कर्मकाण्ड', 'संस्कारको प्रकार, मिति र स्थान बताउनुहोस्। आवश्यक सामग्रीबारे सँगै छलफल गरौँ।'],
+    ['पुराण वाचन', 'पुराण वाचनका लागि मिति, अवधि र तयारीबारे अग्रिम सल्लाह गर्नुहोस्।']
   ],
   en: [
-    ['Religious rituals', 'Services are available for religious ceremonies and traditional rites. Contact the practice beforehand to coordinate the ceremony, location, and date.'],
-    ['Purana recitation', 'Arrange Purana recitation and religious observances by contacting the practice in advance to discuss preparation and availability.']
+    ['Religious rituals', 'Share the occasion, date and location so we can discuss what to prepare.'],
+    ['Purana recitation', 'Arrange a date and duration for the recitation and discuss preparations in advance.']
   ]
 };
