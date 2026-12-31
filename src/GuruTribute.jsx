@@ -25,5 +25,15 @@ export default function GuruTribute({ne}) {
     <p className="dedication">{ne
       ? 'पं. खगेश्वोर सुवेदीलाई ज्ञान र मार्गदर्शन दिनुहुने आदरणीय गुरुजनका चरणमा सादर नमन। यहाँहरूबाट पाएको ज्ञान र संस्कार आज पनि उहाँको हरेक परामर्श र अनुष्ठानमा जीवित छ।'
       : 'With deep gratitude to the gurus who taught and guided Pandit Khageshwor Subedi. Their lessons live on in each consultation he gives and every ceremony he conducts.'}</p>
+    <figure className="father">
+      <img src="/krishnalal-portrait.png" width="784" height="1140" loading="lazy" alt={ne ? 'ज्यो. पं. कृष्णलाल सुबेदी' : 'Jyotish Pandit Krishnalal Subedi'} />
+      <figcaption>
+        <span>{ne ? 'पूजनीय पिताजी एवं गुरु' : 'His father and guru'}</span>
+        <h3>{ne ? 'ज्यो. पं. कृष्णलाल सुबेदी' : 'Jyotish Pandit Krishnalal Subedi'}</h3>
+        <p>{ne
+          ? 'पं. खगेश्वोर सुवेदीले आफ्ना पिताजीसँग ज्योतिष विद्या सिक्नुभयो। पिताको माया र गुरुको मार्गदर्शन एकसाथ दिनुहुने उहाँका चरणमा कोटि कोटि प्रणाम।'
+          : 'Pandit Khageshwor Subedi studied Jyotish with his father. We bow with gratitude to the man who gave him both a father’s love and a guru’s guidance.'}</p>
+      </figcaption>
+    </figure>
   </section>;
 }
