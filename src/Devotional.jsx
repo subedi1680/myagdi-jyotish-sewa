@@ -3,6 +3,7 @@ import {content} from './content';
 import {PracticeSeal, Portrait} from './Identity';
 import ConsultationArt from './ConsultationArt';
 import Visit from './Visit';
+import GuruTribute from './GuruTribute';
 import Introduction from './Introduction';
 import Welcome from './Welcome';
 import {TraditionalServices, PracticeFAQ} from './PracticeDetails';
@@ -78,6 +79,7 @@ export default function Devotional({lang, year}) {
             <a href="#consultations">{copy.consultationsLink}</a>
             <a className="mobile-link" href="#traditional-services">{ne ? 'कर्मकाण्ड तथा पुराण वाचन' : 'Rituals and Purana recitation'}</a>
             <a href="#introduction">{ne ? 'परिचय' : 'Practitioner'}</a>
+            <a href="#gurus">{ne ? 'गुरु वन्दना' : 'Gurus'}</a>
             <a href="#location">{ne ? 'सम्पर्क' : 'Contact'}</a>
             <div className="menu-contact">
               <a href={'tel:' + practicePhone}>{copy.callAction} {practicePhoneLabel}</a>
@@ -124,6 +126,7 @@ export default function Devotional({lang, year}) {
           </section>
           <TraditionalServices ne={ne} />
           <Introduction ne={ne} />
+          <GuruTribute ne={ne} />
           <ConsultationProcess ne={ne} />
           <PracticeFAQ ne={ne} />
           <Visit ne={ne} address={t.address} whatsapp={whatsapp} action={copy.action} />

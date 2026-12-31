@@ -41,6 +41,7 @@ export default function Introduction({ne}) {
       <div className="practitioner-copy">
         <p className="practitioner-label">{text.label}</p><h2 id="practitioner-name" className="practitioner-name">{ne ? 'ज्यो. पं. खगेश्वोर सुवेदी' : 'Jyotish Pandit Khageshwor Subedi'}</h2>
         {text.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+        <a href="#gurus">{ne ? 'गुरु वन्दना' : 'Honouring his gurus'} ↓</a>
       </div>
     </div>
   </section>;
