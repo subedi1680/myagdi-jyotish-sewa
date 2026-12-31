@@ -10,6 +10,8 @@ const traditionalServiceImages = [
 export function TraditionalServices({ne}) {
   const services = traditionalServices[ne ? 'ne' : 'en'];
   return <section className="traditional-services" id="traditional-services" aria-labelledby="traditional-heading">
+    <figure className="ceremony marked-photo"><img src="/ceremony.jpg" width="960" height="958" loading="lazy"
+      alt={ne ? 'फूलमालामा सजिएका पं. खगेश्वोर सुवेदी' : 'Pandit Khageshwor Subedi wearing flower garlands at a ceremony'} /></figure>
     <h2 id="traditional-heading">{ne ? 'धार्मिक संस्कार तथा पुराण वाचन' : 'Rituals and Purana recitation'}</h2>
     <div>
       {services.map(([title, description], index) => (
