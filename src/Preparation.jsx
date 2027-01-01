@@ -1,4 +1,5 @@
 import React, {useState} from 'react';
+import {guidanceLink} from './whatsapp';
 import {content} from './content';
 import {traditionalServices} from './editorial';
 
@@ -19,15 +20,20 @@ const lists = {
   ]
 };
 
-export default function Preparation({ne}) {
+export default function Preparation({ne, setTopic}) {
   const lang = ne ? 'ne' : 'en';
   const [selected, select] = useState(0);
   const services = [...content[lang].services.slice(0,3), ...traditionalServices[lang]];
+  const link = i => guidanceLink(services[i][0], lang, i);
+  function choose(i) {
+    select(i);
+    setTopic({lang, link: link(i)});
+  }
   return <details className="preparation" id="preparation">
     <summary>{ne ? 'परामर्श वा कार्यक्रमका लागि के तयारी गर्ने?' : 'What should I prepare?'}</summary>
     <div>
       <label>{ne ? 'सेवा छान्नुहोस्' : 'Choose a service'}
-        <select value={selected} onChange={e => select(Number(e.target.value))}>
+        <select value={selected} onChange={e => choose(Number(e.target.value))}>
           {services.map(([name], i) => <option key={name} value={i}>{name}</option>)}
         </select>
       </label>
@@ -37,5 +43,8 @@ export default function Preparation({ne}) {
         </ul>
       )}
     </div>
+    <a className="contact-action" href={link(selected)} target="_blank" rel="noreferrer">
+      {ne ? 'WhatsApp मा सोध्नुहोस्' : 'Ask on WhatsApp'} · {services[selected][0]} ↗
+    </a>
   </details>;
 }

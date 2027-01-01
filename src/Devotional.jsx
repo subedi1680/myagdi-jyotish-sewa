@@ -2,6 +2,7 @@ import React, {useCallback, useEffect, useRef, useState} from 'react';
 import {content} from './content';
 import {PracticeSeal, Portrait, WhatsAppLink} from './Identity';
 import ConsultationArt from './ConsultationArt';
+import Patro from './Patro';
 import Visit from './Visit';
 import GuruTribute from './GuruTribute';
 import Introduction from './Introduction';
@@ -23,7 +24,8 @@ export default function Devotional({lang, year}) {
   const ne = lang === 'ne';
   const t = content[lang];
   const copy = editorial[lang];
-  const whatsapp = 'https://wa.me/' + practicePhone.slice(1) + '?text=' + encodeURIComponent(t.message);
+  const [topic, setTopic] = useState(null);
+  const whatsapp = topic?.lang === lang ? topic.link : 'https://wa.me/' + practicePhone.slice(1) + '?text=' + encodeURIComponent(t.message);
 
   useEffect(() => {
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -109,13 +111,14 @@ export default function Devotional({lang, year}) {
               </figcaption>
             </figure>
           </section>
+          <Patro lang={lang} />
           <section className="simple-services" id="consultations">
             <h2>{copy.servicesTitle}</h2>
             <div>
               {t.services.slice(0, 3).map(([name], i) => {
                 return (
                   <a key={name} aria-label={ne ? `${name} — WhatsApp मा खोल्नुहोस् (नयाँ ट्याब)` : `${name} — open WhatsApp (new tab)`}
-                    href={guidanceLink(name, lang)} target="_blank" rel="noreferrer">
+                    href={guidanceLink(name, lang, i)} target="_blank" rel="noreferrer">
                     <ConsultationArt index={i} />
                     <h3>{name}</h3>
                     <p>{copy.descriptions[i]}</p>
@@ -128,7 +131,7 @@ export default function Devotional({lang, year}) {
           <TraditionalServices ne={ne} />
           <Introduction ne={ne} />
           <GuruTribute ne={ne} />
-          <ConsultationProcess ne={ne} />
+          <ConsultationProcess ne={ne} setTopic={setTopic} />
           <PracticeFAQ ne={ne} />
           <Visit ne={ne} address={t.address} whatsapp={whatsapp} action={copy.action} />
         </main>

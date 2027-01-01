@@ -21,7 +21,7 @@ export function TraditionalServices({ne}) {
             loading="lazy" decoding="async" />
           <h3>{title}</h3>
           <p>{description}</p>
-          <a href={guidanceLink(title, ne ? 'ne' : 'en')} target="_blank" rel="noreferrer">{ne ? 'कार्यक्रमबारे सम्पर्क गर्नुहोस्' : 'Discuss your ceremony'} ↗</a>
+          <a href={guidanceLink(title, ne ? 'ne' : 'en', index + 3)} target="_blank" rel="noreferrer">{ne ? 'कार्यक्रमबारे सम्पर्क गर्नुहोस्' : 'Discuss your ceremony'} ↗</a>
         </article>
       ))}
     </div>

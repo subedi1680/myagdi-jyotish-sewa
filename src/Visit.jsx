@@ -20,6 +20,9 @@ export default function Visit({ ne, address, whatsapp, action }) {
             <a className="button" href={whatsapp} target="_blank" rel="noreferrer">{action} ↗</a>
             <a className="visit-phone" href={'tel:' + practicePhone}>{practicePhoneLabel}</a>
           </div>
+          <a className="contact-action" href="/khageshwor-subedi.vcf" download>
+            {ne ? 'फोनमा सम्पर्क सुरक्षित गर्नुहोस्' : 'Save contact to phone'} ↓
+          </a>
           <details id="contact-card">
             <summary>{ne ? 'सम्पर्क कार्ड' : 'Visiting card'}</summary>
             <img src="/myagdi-contact.png" width="1120" height="640" loading="eager"
