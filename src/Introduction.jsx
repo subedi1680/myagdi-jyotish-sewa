@@ -14,7 +14,6 @@ const introduction = {
     paragraphs: [
       'For nearly three decades, Pandit Khageshwor Subedi has read birth charts, advised on Vastu, conducted rituals and recited the Puranas in Pokhara.',
       'He studied Jyotish with his father, Pandit Krishnalal Subedi. At Gurukul Ashram in Pang, Parbat, he continued his studies under Pandit Yedu Bastola, Jyotirvid Gaurishwor Rijal and Daivagya Khagraj Rijal (Bhaswoti).',
-      'He completed the Madhyama qualification at Maharshi Ved Vigyan Vishwa Vidyapeeth in Ghaziabad and earned a Bachelor of Education in Nepali in 2064 B.S.'
     ],
     portrait: 'Pandit Khageshwor Subedi in prayer at the shrine',
   }
