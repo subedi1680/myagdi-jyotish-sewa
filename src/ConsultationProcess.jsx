@@ -1,4 +1,5 @@
 import React from 'react';
+import Preparation from './Preparation';
 
 function stepNumber(index, ne) {
   const number = String(index + 1).padStart(2, '0');
@@ -21,5 +22,6 @@ export default function ConsultationProcess({ne}) {
       <span className="process-number" aria-hidden="true">{stepNumber(index, ne)}</span>
       <h3>{title}</h3><p>{description}</p>
     </li>)}</ol>
+    <Preparation ne={ne} />
   </section>;
 }
