@@ -1,23 +1,24 @@
 # Myagdi Jyotish Sewa
 
-A bilingual website for an astrology practice in Pokhara. Visitors can compare consultation options in Nepali and English before contacting the practice.
+A Nepali and English website for an astrology practice in Pokhara, Nepal. Visitors can explore five services, check what to prepare and start a WhatsApp conversation with the right questions already filled in.
 
 **[Live demo](https://myagdi-jyotish-sewa.vercel.app/)** · [Case study](https://www.subedirajan.com.np/projects/myagdi-jyotish-sewa/)
 
 ![React](https://img.shields.io/badge/React-252943?style=flat&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-252943?style=flat&logo=vite&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-252943?style=flat&logo=javascript&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-252943?style=flat&logo=css&logoColor=white)
 
-![Nepali homepage with a framed illustration of Ganesha](docs/screenshots/myagdi-home.webp)
+![Nepali homepage with the practitioner portrait and daily calendar](docs/screenshots/myagdi-home.png)
 
-## Try it
+## Explore the site
 
-1. Start on the [Nepali homepage](https://myagdi-jyotish-sewa.vercel.app/) or open [the English version](https://myagdi-jyotish-sewa.vercel.app/en/).
-2. Browse the consultation cards. Switch to dark mode, enlarge the text or pause animations. Preferences persist in your browser.
+- Open the [Nepali homepage](https://myagdi-jyotish-sewa.vercel.app/) or [English version](https://myagdi-jyotish-sewa.vercel.app/en/). The calendar uses Nepal time and shows the Bikram Sambat date, the tithi at Kathmandu sunrise and the next listed festival when available.
+- Choose a service in the [preparation checklist](https://myagdi-jyotish-sewa.vercel.app/en/#preparation). For marriage consultations, for example, the checklist covers both people's birth details. The WhatsApp draft asks what to bring and when to meet. Visitors review the message before sending it.
+- [Find the practice](https://myagdi-jyotish-sewa.vercel.app/en/#location), save the contact as a vCard or print the bilingual visiting card with a QR code.
 
-Contact links open WhatsApp, phone or email. The visitor sends the message and the practice confirms the appointment directly.
-
-| Consultation cards | Accessibility controls |
+| Consultation options | Service-specific checklist |
 | --- | --- |
-| ![Consultation cards](docs/screenshots/myagdi-services.webp) | ![Accessibility controls](docs/screenshots/myagdi-access.webp) |
+| ![Illustrated birth chart, marriage and career consultation cards](docs/screenshots/myagdi-services.png) | ![Marriage and compatibility checklist with a WhatsApp link](docs/screenshots/myagdi-checklist.png) |
+
+The site supports dark mode, adjustable text size and reduced motion. Calendar data comes from [Nepali Calendar](https://www.npmjs.com/package/@nepali-calendar/nepali-calendar) and loads separately from the initial page.
 
 ## Run locally
 
