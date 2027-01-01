@@ -1,6 +1,6 @@
 import React, {useCallback, useEffect, useRef, useState} from 'react';
 import {content} from './content';
-import {PracticeSeal, Portrait} from './Identity';
+import {PracticeSeal, Portrait, WhatsAppLink} from './Identity';
 import ConsultationArt from './ConsultationArt';
 import Visit from './Visit';
 import GuruTribute from './GuruTribute';
@@ -136,6 +136,7 @@ export default function Devotional({lang, year}) {
           <span className="footer-peace" lang="sa">ॐ शान्तिः शान्तिः शान्तिः</span>
           <span className="footer-credit" lang="en">Website created by Er. Rajan Subedi</span>
         </footer>
+        <WhatsAppLink href={whatsapp} label={copy.whatsappAction} />
         <Accessibility ne={ne} paused={paused} setPaused={setPaused} />
       </div>
     </div>

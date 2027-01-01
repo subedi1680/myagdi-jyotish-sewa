@@ -36,3 +36,11 @@ export function Portrait({ne}) {
   </svg>;
 }
 
+export function WhatsAppLink({href, label}) {
+  return <a className="quick-message" href={href} target="_blank" rel="noreferrer" aria-label={label} title={label}>
+    <svg width="27" height="27" viewBox="0 0 32 32" aria-hidden="true" fill="currentColor">
+      <path fill="none" stroke="currentColor" strokeWidth="2.3" d="M4 28l1.8-6a12.4 12.4 0 1 1 4.6 4.4Z"/>
+      <path d="M11 9c-1 .3-2 2-2 3.5 0 3.7 6.2 10.5 11 10.5 2.5 0 3.7-2.3 3.4-3.5l-4-2c-.9-.4-1.6 2.1-2.5 1.5a12 12 0 0 1-4.3-4.2c-.5-.8 1.7-1.5 1.4-2.5l-1.5-3.2Z"/>
+    </svg>
+  </a>;
+}
