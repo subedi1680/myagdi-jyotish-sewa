@@ -20,6 +20,13 @@ export default function Visit({ ne, address, whatsapp, action }) {
             <a className="button" href={whatsapp} target="_blank" rel="noreferrer">{action} ↗</a>
             <a className="visit-phone" href={'tel:' + practicePhone}>{practicePhoneLabel}</a>
           </div>
+          <details id="contact-card">
+            <summary>{ne ? 'सम्पर्क कार्ड' : 'Visiting card'}</summary>
+            <img src="/myagdi-contact.png" width="1120" height="640" loading="eager"
+              alt={ne ? 'म्याग्दी ज्योतिष सेवाको सम्पर्क कार्ड र वेबसाइटको क्यूआर कोड' : 'Myagdi Jyotish Sewa visiting card with website QR code'} />
+            <a href="/myagdi-contact.png" download>{ne ? 'कार्ड डाउनलोड गर्नुहोस्' : 'Download card'}</a>
+            <button type="button" onClick={() => window.print()}>{ne ? 'प्रिन्ट गर्नुहोस्' : 'Print card'}</button>
+          </details>
         </div>
         <iframe className="visit-map" loading="lazy" title={ne ? 'पोखरामा म्याग्दी ज्योतिष सेवाको नक्सा' : 'Map of Myagdi Jyotish Sewa in Pokhara'}
           src={'https://maps.google.com/maps?q=' + destination + '&z=16&hl=' + (ne ? 'ne' : 'en') + '&output=embed'}

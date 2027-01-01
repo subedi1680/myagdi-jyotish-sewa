@@ -53,6 +53,7 @@ export default function Devotional({lang, year}) {
 
   return (
     <div className="devotional" data-paused={paused}>
+      <img className="print-card" src="/myagdi-contact.png" alt="" />
       {welcome && <Welcome ne={ne} paused={paused} onComplete={closeWelcome} />}
       <div inert={welcome || undefined}>
         <a className="skip-link" href="#main-content">{ne ? 'मुख्य सामग्रीमा जानुहोस्' : 'Skip to main content'}</a>
